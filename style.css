@@ -1,0 +1,148 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&family=Libre+Franklin:ital,wght@0,100..900;1,100..900&display=swap");
+
+:root {
+  /* ====== COLORS ====== */
+
+  /* Primary */
+  --Teal-500: rgb(42, 178, 175);
+  --teal-2-500: rgb(46, 194, 192);
+  --Green-400: rgb(192, 223, 52);
+  /* Neutral  */
+  --Teal-100: rgb(229, 239, 245);
+  --Gray-500: rgb(152, 166, 189);
+
+  /* ====== TYPOGRAPHY ====== */
+  --font-size: 15px;
+  --font-family: "Karla", sans-serif;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--Teal-100);
+}
+
+main {
+  min-height: 100dvh;
+  max-width: 100%;
+  display: grid;
+  place-items: center;
+}
+
+section {
+  max-width: 560px;
+  display: flex;
+  flex-direction: column;
+  place-items: center;
+  border-radius: 8px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.join {
+  background-color: white;
+  padding: 24px;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+}
+.join h1 {
+  font-size: 24px;
+  color: var(--Teal-500);
+  margin-bottom: 1rem;
+}
+.join h2 {
+  font-size: 18px;
+  color: var(--Green-400);
+  margin-bottom: 10px;
+}
+.join p {
+  font-size: var(--font-size);
+  color: var(--Gray-500);
+  line-height: 1.6;
+}
+
+.bottom {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 100%;
+}
+
+.subscription {
+  background-color: var(--Teal-500);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  padding: 24px;
+  gap: 8px;
+  border-bottom-left-radius: 8px;
+  color: white;
+}
+.subscription h2 {
+  font-size: 20px;
+  opacity: 0.9;
+}
+.pricing {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: white;
+  font-size: 24px;
+  font-weight: 700;
+}
+.subscription span {
+  opacity: 0.6;
+  font-size: var(--font-size);
+  font-weight: 400;
+}
+.access {
+  font-size: var(--font-size);
+  opacity: 0.9;
+}
+.subscription button {
+  background-color: var(--Green-400);
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.2);
+  transition: opacity 200ms;
+}
+.subscription button:hover {
+  opacity: 0.9;
+}
+
+.why {
+  padding: 28px;
+  background-color: var(--teal-2-500);
+  border-bottom-right-radius: 8px;
+  color: white;
+}
+.why h2 {
+  color: white;
+  font-size: 18px;
+  margin-bottom: 8px;
+  opacity: 0.9;
+}
+ul {
+  list-style: none;
+}
+li {
+  margin-bottom: 4px;
+  font-size: var(--font-size);
+  opacity: 0.7;
+}
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
